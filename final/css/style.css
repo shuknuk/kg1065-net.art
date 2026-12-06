@@ -99,3 +99,10 @@ h3 { font-size: 28px; font-weight: 400; }
 .window.dragging { animation: none; }
 .titlebar:focus-visible { outline: 2px dotted #fff; outline-offset: -5px; }
 @media(max-width:600px) { h1 { font-size: 42px; } .desktop-icons button,.task { font-size: 14px; } .task { padding: 7px 5px; } }
+.route-back { margin: -5px 24px 22px; padding: 0; border: 0; background: transparent; color: #154a9b; text-decoration: underline; font-size: 17px; }
+.record-path { font-size: 15px; line-height: 1.2; color: #586477; border-bottom: 1px solid #c7c3b1; padding-bottom: 10px; overflow-wrap: anywhere; }
+.trace.receipt::before { background: #eee; border-style: dotted; }
+.trace.receipt::after { content: 'receipt.txt'; }
+/* Long wizard routes must scroll without hiding the title bar or taskbar. */
+.window[data-floating] { max-height: calc(100dvh - 74px); overflow-y: auto; }
+.window[data-floating] > .titlebar { position: sticky; top: 0; z-index: 1; }

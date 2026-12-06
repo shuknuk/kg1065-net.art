@@ -74,3 +74,28 @@ body.observed .archive > .titlebar { background: linear-gradient(#6e829f,#3d526f
 @media(max-width:1000px) { main { grid-template-columns: 1fr; max-width: 780px; padding-top: 35px; margin-left: 115px; gap: 27px; } .request { margin-top: 0; } h1 { font-size: 39px; max-width: 15ch; } }
 @media(max-width:600px) { .desktop-icons { position: relative; top: auto; left: auto; width: auto; display: flex; gap: 12px; margin: 15px 14px 0; } .desktop-icons button { width: 85px; font-size: 10px; } .desktop-symbol { transform: scale(.8); } main { display: flex; flex-direction: column; margin: 0; padding: 25px 15px 45px; } main > section { width: 100%; } h1 { font-size: 35px; } .task { font-size: 10px; padding: 7px; } .tray { display: none; } .about { top: 12vh; left: 5vw; } .field { grid-template-columns: repeat(4,minmax(0,1fr)); padding: 16px 8px; } }
 @media(prefers-reduced-motion:no-preference) { body { transition: background-color .4s; } .window { animation: appear .17s ease-out; } @keyframes appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } } }
+
+@font-face {
+  font-family: 'Desktop Pixel';
+  src: url('../fonts/VT323-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+/* VT323 supplies actual pixel-shaped glyphs rather than a blur/filter effect. */
+:root { font-family: 'Desktop Pixel', monospace; font-size: 17px; }
+body, button, .titlebar, .titlebar button, #start, .about-copy { font-family: 'Desktop Pixel', monospace; font-weight: 400; }
+.titlebar { font-size: 19px; text-shadow: 1px 1px #0b3895; cursor: grab; touch-action: none; user-select: none; }
+.titlebar:active { cursor: grabbing; }
+.titlebar button { font-size: 20px; cursor: pointer; }
+h1 { font-weight: 400; letter-spacing: -.02em; font-size: clamp(38px,4vw,57px); }
+h2 { font-size: 25px; font-weight: 400; }
+h3 { font-size: 28px; font-weight: 400; }
+.intro, #evidence, .choices button, .actions button, #challenge, .about-copy { font-size: 18px; line-height: 1.25; }
+.request > .eyebrow, .reading .eyebrow, .footnote, .field-caption, .legend, #count, .empty, .addressbar, .menubar, .tray, #start-menu p { font-size: 15px; }
+.desktop-icons button, .task, .trace, .trace::after { font-size: 16px; }
+#start { font-size: 26px; font-style: italic; }
+.properties-label { font-size: 17px; }
+.window.dragging { animation: none; }
+.titlebar:focus-visible { outline: 2px dotted #fff; outline-offset: -5px; }
+@media(max-width:600px) { h1 { font-size: 42px; } .desktop-icons button,.task { font-size: 14px; } .task { padding: 7px 5px; } }

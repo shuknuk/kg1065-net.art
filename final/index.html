@@ -1,45 +1,127 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Small Permission — An Unfinished Record</title>
-<link rel="stylesheet" href="css/style.css?v=6">
-</head>
-<body>
-<nav class="desktop-icons" aria-label="Desktop shortcuts">
-<button data-open="request"><span class="desktop-symbol computer" aria-hidden="true">▤</span>A Small Permission</button>
-<button data-open="archive"><span class="desktop-symbol folder" aria-hidden="true"></span>My Records</button>
-<button id="about-button"><span class="desktop-symbol note" aria-hidden="true">i</span>Read me</button>
-</nav>
-<aside id="about" class="about window" hidden><div class="titlebar"><span>Read me — Notepad</span><button data-close="about" aria-label="Close Read me">×</button></div><div class="about-copy"><h2>A Small Permission</h2><p>A fictional desktop by Kinshuk Goel.</p><p>Give the page one answer. Watch what it decides that answer says about you.</p><p>You can inspect its records, dispute their claims, or erase them. Start with one of four permissions, then follow its decisions. Temporary files last 20 or 40 seconds; you choose whether an empty receipt remains. Refusing creates no new record.</p><p>Nothing is sent or saved. Reloading clears this tab's memory.</p></div></aside>
-<main>
-<section id="request" class="request window" aria-labelledby="title">
-<div class="titlebar"><span>▤ A Small Permission</span><button data-close="request" aria-label="Minimize permission window">_</button></div><p class="eyebrow" id="mode">01 / a quiet request</p>
-<h1 id="title" tabindex="-1">May I keep<br>one small thing?</h1>
-<p class="intro" id="message">Just this click. I promise.</p>
-<div id="choices" class="choices">
-</div>
-<button id="route-back" class="route-back" hidden>← Back one decision</button>
-<div id="actions" class="actions" hidden>
-<button id="another">Make another choice</button>
-<button id="erase">Erase the record</button>
-</div>
-<p class="footnote">A fictional interface. Choices stay in this tab's memory. Nothing is sent or saved after reload.</p>
-</section>
-<section id="archive" class="archive window" aria-labelledby="archive-title">
-<div class="titlebar"><span>My Records</span><button data-close="archive" aria-label="Minimize My Records">_</button></div><div class="menubar">File&nbsp;&nbsp; Edit&nbsp;&nbsp; View&nbsp;&nbsp; Favorites&nbsp;&nbsp; Tools&nbsp;&nbsp; Help</div><div class="addressbar">Address <span>▰ My Computer / My Records</span></div><div class="archive-heading"><h2 id="archive-title">My Records</h2><span id="count">00 traces</span></div>
-<div id="field" class="field"><p class="empty">Nothing filed. Yet.</p></div>
-<p class="field-caption">Click a file. Read what it thinks it knows.</p>
-<section class="reading" aria-live="polite" aria-atomic="true">
-<div class="properties-label">File Properties</div><p class="eyebrow" id="record-label">no file selected</p>
-<h3 id="inference">You haven’t done anything.</h3>
-<p id="record-path" class="record-path" hidden></p>
-<p id="evidence">It is already waiting to make something of that.</p>
-<button id="challenge" hidden>That isn't what I meant</button>
-</section>
-<p class="legend"><span>● remembered</span><span>◌ temporary</span><span>× disputed</span></p>
-</section>
-</main>
-<div id="start-menu" hidden><strong>Guest</strong><button data-open="request">▤ A Small Permission</button><button data-open="archive">▰ My Records</button><button id="start-about">Read me</button><p>All records stay in this tab.</p></div>
-<footer class="taskbar"><button id="start" aria-expanded="false" aria-controls="start-menu"><span aria-hidden="true">▦</span> start</button><button data-open="request" class="task">▤ A Small Permission</button><button data-open="archive" class="task">▰ My Records</button><span id="desktop-status" class="tray" aria-live="polite">Guest · memory empty</span></footer>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A Small Permission — An Unfinished Record</title>
+    <link rel="stylesheet" href="css/style.css?v=7" />
+  </head>
+  <body>
+    <nav class="desktop-icons" aria-label="Desktop shortcuts">
+      <button data-open="request">
+        <span class="desktop-symbol computer" aria-hidden="true">▤</span>A Small
+        Permission
+      </button>
+      <button data-open="archive">
+        <span class="desktop-symbol folder" aria-hidden="true"></span>My Records
+      </button>
+      <button id="about-button">
+        <span class="desktop-symbol note" aria-hidden="true">i</span>Read me
+      </button>
+    </nav>
+    <aside id="about" class="about window" hidden>
+      <div class="titlebar">
+        <span>Read me — Notepad</span
+        ><button data-close="about" aria-label="Close Read me">×</button>
+      </div>
+      <div class="about-copy">
+        <h2>A Small Permission</h2>
+        <p>A fictional desktop by Kinshuk Goel.</p>
+        <p>
+          Give the page one answer. Watch what it decides that answer says about
+          you.
+        </p>
+        <p>
+          You can inspect its records, dispute their claims, or erase them.
+          Start with one of four permissions, then follow its decisions.
+          Temporary files last 20 or 40 seconds; you choose whether an empty
+          receipt remains. Refusing creates no new record.
+        </p>
+        <p>Nothing is sent or saved. Reloading clears this tab's memory.</p>
+      </div>
+    </aside>
+    <main>
+      <section id="request" class="request window" aria-labelledby="title">
+        <div class="titlebar">
+          <span>▤ A Small Permission</span
+          ><button data-close="request" aria-label="Minimize permission window">
+            _
+          </button>
+        </div>
+        <p class="eyebrow" id="mode">01 / a quiet request</p>
+        <h1 id="title" tabindex="-1">May I keep<br />one small thing?</h1>
+        <p class="intro" id="message">Just this click. I promise.</p>
+        <div id="choices" class="choices"></div>
+        <button id="route-back" class="route-back" hidden>
+          ← Back one decision
+        </button>
+        <div id="actions" class="actions" hidden>
+          <button id="another">Make another choice</button>
+          <button id="erase">Erase the record</button>
+        </div>
+        <p class="footnote">
+          A fictional interface. Choices stay in this tab's memory. Nothing is
+          sent or saved after reload.
+        </p>
+      </section>
+      <section
+        id="archive"
+        class="archive window"
+        aria-labelledby="archive-title"
+      >
+        <div class="titlebar">
+          <span>My Records</span
+          ><button data-close="archive" aria-label="Minimize My Records">
+            _
+          </button>
+        </div>
+        <div class="menubar">
+          File&nbsp;&nbsp; Edit&nbsp;&nbsp; View&nbsp;&nbsp;
+          Favorites&nbsp;&nbsp; Tools&nbsp;&nbsp; Help
+        </div>
+        <div class="addressbar">
+          Address <span>▰ My Computer / My Records</span>
+        </div>
+        <div class="archive-heading">
+          <h2 id="archive-title">My Records</h2>
+          <span id="count">00 traces</span>
+        </div>
+        <div id="field" class="field">
+          <p class="empty">Nothing filed. Yet.</p>
+        </div>
+        <p class="field-caption">Click a file. Read what it thinks it knows.</p>
+        <section class="reading" aria-live="polite" aria-atomic="true">
+          <div class="properties-label">File Properties</div>
+          <p class="eyebrow" id="record-label">no file selected</p>
+          <h3 id="inference">You haven’t done anything.</h3>
+          <p id="record-path" class="record-path" hidden></p>
+          <p id="evidence">It is already waiting to make something of that.</p>
+          <button id="challenge" hidden>That isn't what I meant</button>
+        </section>
+        <p class="legend">
+          <span>● remembered</span><span>◌ temporary</span
+          ><span>× disputed</span>
+        </p>
+      </section>
+    </main>
+    <div id="start-menu" hidden>
+      <strong>Guest</strong
+      ><button data-open="request">▤ A Small Permission</button
+      ><button data-open="archive">▰ My Records</button
+      ><button id="start-about">Read me</button>
+      <p>All records stay in this tab.</p>
+    </div>
+    <footer class="taskbar">
+      <button id="start" aria-expanded="false" aria-controls="start-menu">
+        <span aria-hidden="true">▦</span> start</button
+      ><button data-open="request" class="task">▤ A Small Permission</button
+      ><button data-open="archive" class="task">▰ My Records</button
+      ><span id="desktop-status" class="tray" aria-live="polite"
+        >Guest · memory empty</span
+      >
+    </footer>
+    <script src="js/story.js?v=7"></script>
+    <script src="js/windows.js?v=7"></script>
+    <script src="js/script.js?v=7"></script>
+  </body>
+</html>
